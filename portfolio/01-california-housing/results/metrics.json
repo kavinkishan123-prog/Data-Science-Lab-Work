@@ -1,0 +1,32 @@
+{
+  "dataset": "California Housing (1990 census block groups)",
+  "rows": 20640,
+  "features": 13,
+  "missing_total_bedrooms": 207,
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "seed": 42,
+  "target_units": "USD",
+  "linear_regression": {
+    "mae_usd": 49843.229767529956,
+    "rmse_usd": 68572.37959102631,
+    "r2": 0.6506806062223016
+  },
+  "mean_baseline": {
+    "mae_usd": 91532.0118120871,
+    "rmse_usd": 116033.67712684258,
+    "r2": -0.00021270623400959643
+  },
+  "median_value_by_ocean_proximity": {
+    "<1H OCEAN": 240084.2855,
+    "INLAND": 124805.392,
+    "ISLAND": 380440.0,
+    "NEAR BAY": 259212.3118,
+    "NEAR OCEAN": 249433.9774
+  },
+  "limitations": [
+    "1990 census values are historical, not current market prices.",
+    "A random split can place nearby districts in both train and test sets; spatial generalization may be lower.",
+    "This model is an educational baseline, not a valuation tool."
+  ]
+}

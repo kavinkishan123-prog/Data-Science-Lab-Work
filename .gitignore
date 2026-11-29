@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+portfolio/01-california-housing/data/housing.csv
+portfolio/01-california-housing/results/holdout_predictions.csv
+portfolio/02-titanic/data/titanic.csv
+portfolio/02-titanic/results/holdout_predictions.csv
+portfolio/03-student-performance/results/holdout_predictions.csv
+portfolio/04-sql-retail/data/retail_sample.csv
+portfolio/04-sql-retail/results/*.csv
