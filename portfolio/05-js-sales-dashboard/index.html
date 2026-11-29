@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail Performance | Portfolio Dashboard</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div><p class="eyebrow">PORTFOLIO PROJECT · SAMPLE DATA</p><h1>Retail performance</h1><p class="subtitle" id="period"></p></div>
+      <label class="view-picker">Explore
+        <select id="view" aria-label="Choose a chart view">
+          <option value="monthly">Monthly sales</option>
+          <option value="region-profit">Profit by region</option>
+          <option value="region-sales">Sales by region</option>
+          <option value="category-profit">Profit by category</option>
+          <option value="discount-profit">Profit by discount band</option>
+          <option value="subcategory-profit">Profit by sub-category</option>
+        </select>
+      </label>
+    </header>
+    <section class="kpis" aria-label="Key performance indicators">
+      <article><span>Total sales</span><strong id="sales">—</strong></article>
+      <article><span>Total profit</span><strong id="profit">—</strong></article>
+      <article><span>Profit margin</span><strong id="margin">—</strong></article>
+      <article><span>Orders</span><strong id="orders">—</strong></article>
+      <article><span>Average order value</span><strong id="aov">—</strong></article>
+    </section>
+    <section class="chart-card">
+      <div class="chart-heading"><div><h2 id="chart-title">Monthly sales</h2><p id="chart-note">Monthly sales, chronological order</p></div><span class="unit">USD</span></div>
+      <div id="chart" role="img" aria-label="Retail performance chart"></div>
+    </section>
+    <footer><p>Tableau Sample Superstore · fictional retailer · 2014–2017</p><p>Discount and profit patterns are associations, not proof of causation.</p></footer>
+  </main>
+  <script src="src/app.js" defer></script>
+</body>
+</html>

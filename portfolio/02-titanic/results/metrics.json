@@ -1,0 +1,31 @@
+{
+  "dataset": "Titanic passenger survival sample",
+  "rows": 891,
+  "train_rows": 713,
+  "test_rows": 178,
+  "seed": 42,
+  "missing_age": 177,
+  "survival_rate": 0.3838383838383838,
+  "logistic_regression": {
+    "accuracy": 0.8089887640449438,
+    "precision_survived": 0.7741935483870968,
+    "recall_survived": 0.7058823529411765,
+    "f1_survived": 0.7384615384615385,
+    "roc_auc": 0.884090909090909
+  },
+  "majority_class_accuracy": 0.6157082748948106,
+  "features": [
+    "passenger class",
+    "sex",
+    "age",
+    "siblings/spouses",
+    "parents/children",
+    "fare",
+    "embarkation port"
+  ],
+  "limitations": [
+    "This is a historical passenger sample, not a general model of survival.",
+    "The sample is small and model metrics vary with split choice.",
+    "No causal or modern safety conclusions should be drawn."
+  ]
+}
