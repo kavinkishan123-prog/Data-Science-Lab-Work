@@ -1,0 +1,32 @@
+{
+  "dataset": "UCI Student Performance - Mathematics course",
+  "rows": 395,
+  "train_rows": 316,
+  "test_rows": 79,
+  "seed": 42,
+  "final_grade_mean": 10.415189873417722,
+  "final_grade_median": 11.0,
+  "linear_regression": {
+    "mae_grade_points": 1.1031944057636995,
+    "rmse_grade_points": 1.8922181901018489,
+    "r2": 0.8243776537957104
+  },
+  "mean_baseline": {
+    "mae_grade_points": 3.657266463707739,
+    "rmse_grade_points": 4.759880808386535,
+    "r2": -0.11129536773605353
+  },
+  "correlation_G2_G3": 0.904867989269301,
+  "features": [
+    "G1",
+    "G2",
+    "studytime",
+    "failures",
+    "absences"
+  ],
+  "limitations": [
+    "Only 395 students from two Portuguese schools are included.",
+    "G1 and G2 are earlier-period grades and may not be available at the start of a course.",
+    "Associations do not establish causes; predictions should not be used to make high-stakes decisions."
+  ]
+}

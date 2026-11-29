@@ -1,0 +1,350 @@
+{
+  "kpis": [
+    {
+      "order_lines": 9994,
+      "distinct_orders": 5009,
+      "total_sales": 2297200.86,
+      "total_profit": 286397.02,
+      "profit_margin_pct": 12.47,
+      "average_order_value": 458.61
+    }
+  ],
+  "category_profitability": [
+    {
+      "category": "Technology",
+      "sales": 836154.03,
+      "profit": 145454.95,
+      "margin_pct": 17.4
+    },
+    {
+      "category": "Office Supplies",
+      "sales": 719047.03,
+      "profit": 122490.8,
+      "margin_pct": 17.04
+    },
+    {
+      "category": "Furniture",
+      "sales": 741999.8,
+      "profit": 18451.27,
+      "margin_pct": 2.49
+    }
+  ],
+  "regional_profitability": [
+    {
+      "region": "West",
+      "sales": 725457.82,
+      "profit": 108418.45,
+      "margin_pct": 14.94
+    },
+    {
+      "region": "East",
+      "sales": 678781.24,
+      "profit": 91522.78,
+      "margin_pct": 13.48
+    },
+    {
+      "region": "South",
+      "sales": 391721.91,
+      "profit": 46749.43,
+      "margin_pct": 11.93
+    },
+    {
+      "region": "Central",
+      "sales": 501239.89,
+      "profit": 39706.36,
+      "margin_pct": 7.92
+    }
+  ],
+  "discount_band": [
+    {
+      "discount_band": "0%",
+      "order_lines": 4798,
+      "average_discount_pct": 0.0,
+      "sales": 1087908.47,
+      "profit": 320987.6
+    },
+    {
+      "discount_band": "1-20%",
+      "order_lines": 3803,
+      "average_discount_pct": 19.7,
+      "sales": 846522.24,
+      "profit": 100785.47
+    },
+    {
+      "discount_band": "21-40%",
+      "order_lines": 460,
+      "average_discount_pct": 34.6,
+      "sales": 234137.9,
+      "profit": -35817.47
+    },
+    {
+      "discount_band": ">40%",
+      "order_lines": 933,
+      "average_discount_pct": 70.0,
+      "sales": 128632.25,
+      "profit": -99558.59
+    }
+  ],
+  "loss_subcategories": [
+    {
+      "sub_category": "Tables",
+      "order_lines": 319,
+      "sales": 206965.53,
+      "profit": -17725.48
+    },
+    {
+      "sub_category": "Bookcases",
+      "order_lines": 228,
+      "sales": 114880.0,
+      "profit": -3472.56
+    },
+    {
+      "sub_category": "Supplies",
+      "order_lines": 190,
+      "sales": 46673.54,
+      "profit": -1189.1
+    }
+  ],
+  "monthly_trend": [
+    {
+      "order_month": "2014-01",
+      "sales": 14236.9,
+      "profit": 2450.19
+    },
+    {
+      "order_month": "2014-02",
+      "sales": 4519.89,
+      "profit": 862.31
+    },
+    {
+      "order_month": "2014-03",
+      "sales": 55691.01,
+      "profit": 498.73
+    },
+    {
+      "order_month": "2014-04",
+      "sales": 28295.35,
+      "profit": 3488.84
+    },
+    {
+      "order_month": "2014-05",
+      "sales": 23648.29,
+      "profit": 2738.71
+    },
+    {
+      "order_month": "2014-06",
+      "sales": 34595.13,
+      "profit": 4976.52
+    },
+    {
+      "order_month": "2014-07",
+      "sales": 33946.39,
+      "profit": -841.48
+    },
+    {
+      "order_month": "2014-08",
+      "sales": 27909.47,
+      "profit": 5318.1
+    },
+    {
+      "order_month": "2014-09",
+      "sales": 81777.35,
+      "profit": 8328.1
+    },
+    {
+      "order_month": "2014-10",
+      "sales": 31453.39,
+      "profit": 3448.26
+    },
+    {
+      "order_month": "2014-11",
+      "sales": 78628.72,
+      "profit": 9292.13
+    },
+    {
+      "order_month": "2014-12",
+      "sales": 69545.62,
+      "profit": 8983.57
+    },
+    {
+      "order_month": "2015-01",
+      "sales": 18174.08,
+      "profit": -3281.01
+    },
+    {
+      "order_month": "2015-02",
+      "sales": 11951.41,
+      "profit": 2813.85
+    },
+    {
+      "order_month": "2015-03",
+      "sales": 38726.25,
+      "profit": 9732.1
+    },
+    {
+      "order_month": "2015-04",
+      "sales": 34195.21,
+      "profit": 4187.5
+    },
+    {
+      "order_month": "2015-05",
+      "sales": 30131.69,
+      "profit": 4667.87
+    },
+    {
+      "order_month": "2015-06",
+      "sales": 24797.29,
+      "profit": 3335.56
+    },
+    {
+      "order_month": "2015-07",
+      "sales": 28765.33,
+      "profit": 3288.65
+    },
+    {
+      "order_month": "2015-08",
+      "sales": 36898.33,
+      "profit": 5355.81
+    },
+    {
+      "order_month": "2015-09",
+      "sales": 64595.92,
+      "profit": 8209.16
+    },
+    {
+      "order_month": "2015-10",
+      "sales": 31404.92,
+      "profit": 2817.37
+    },
+    {
+      "order_month": "2015-11",
+      "sales": 75972.56,
+      "profit": 12474.79
+    },
+    {
+      "order_month": "2015-12",
+      "sales": 74919.52,
+      "profit": 8016.97
+    },
+    {
+      "order_month": "2016-01",
+      "sales": 18542.49,
+      "profit": 2824.82
+    },
+    {
+      "order_month": "2016-02",
+      "sales": 22978.82,
+      "profit": 5004.58
+    },
+    {
+      "order_month": "2016-03",
+      "sales": 51715.88,
+      "profit": 3611.97
+    },
+    {
+      "order_month": "2016-04",
+      "sales": 38750.04,
+      "profit": 2977.81
+    },
+    {
+      "order_month": "2016-05",
+      "sales": 56987.73,
+      "profit": 8662.15
+    },
+    {
+      "order_month": "2016-06",
+      "sales": 40344.53,
+      "profit": 4750.38
+    },
+    {
+      "order_month": "2016-07",
+      "sales": 39261.96,
+      "profit": 4432.88
+    },
+    {
+      "order_month": "2016-08",
+      "sales": 31115.37,
+      "profit": 2062.07
+    },
+    {
+      "order_month": "2016-09",
+      "sales": 73410.02,
+      "profit": 9328.66
+    },
+    {
+      "order_month": "2016-10",
+      "sales": 59687.75,
+      "profit": 16243.14
+    },
+    {
+      "order_month": "2016-11",
+      "sales": 79411.97,
+      "profit": 4011.41
+    },
+    {
+      "order_month": "2016-12",
+      "sales": 96999.04,
+      "profit": 17885.31
+    },
+    {
+      "order_month": "2017-01",
+      "sales": 43971.37,
+      "profit": 7140.44
+    },
+    {
+      "order_month": "2017-02",
+      "sales": 20301.13,
+      "profit": 1613.87
+    },
+    {
+      "order_month": "2017-03",
+      "sales": 58872.35,
+      "profit": 14751.89
+    },
+    {
+      "order_month": "2017-04",
+      "sales": 36521.54,
+      "profit": 933.29
+    },
+    {
+      "order_month": "2017-05",
+      "sales": 44261.11,
+      "profit": 6342.58
+    },
+    {
+      "order_month": "2017-06",
+      "sales": 52981.73,
+      "profit": 8223.34
+    },
+    {
+      "order_month": "2017-07",
+      "sales": 45264.42,
+      "profit": 6952.62
+    },
+    {
+      "order_month": "2017-08",
+      "sales": 63120.89,
+      "profit": 9040.96
+    },
+    {
+      "order_month": "2017-09",
+      "sales": 87866.65,
+      "profit": 10991.56
+    },
+    {
+      "order_month": "2017-10",
+      "sales": 77776.92,
+      "profit": 9275.28
+    },
+    {
+      "order_month": "2017-11",
+      "sales": 118447.82,
+      "profit": 9690.1
+    },
+    {
+      "order_month": "2017-12",
+      "sales": 83829.32,
+      "profit": 8483.35
+    }
+  ]
+}
